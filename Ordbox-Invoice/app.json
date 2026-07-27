@@ -4,7 +4,7 @@
     "slug": "Ordbox-Invoice",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./src/assets/assets/img/icon_logo.png",
+    "icon": "./src/assets/img/icon_logo.png",
     "scheme": "ordboxinvoice",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -13,9 +13,9 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./src/assets/img/icon_logo.png",
+        "backgroundImage": "./src/assets/img/icon_logo.png",
+        "monochromeImage": "./src/assets/img/icon_logo.png"
       },
       "predictiveBackGestureEnabled": false
     },

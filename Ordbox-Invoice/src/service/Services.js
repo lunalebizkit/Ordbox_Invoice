@@ -1,4 +1,5 @@
-import { APIBASE } from '../appasionados.json';
+import { APIBASE } from '../ordbox.json';
+
 const {api, apibase, url} = APIBASE;
 export const Service ={
     SignIn: `${url}${apibase}Access/Auth`,
