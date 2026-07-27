@@ -1,0 +1,7 @@
+{
+    "APIBASE": {
+        "apibase": "/api/v2/",
+        "url": "http://api.appasionados.kiltex.com.ar"
+        
+    }
+}
